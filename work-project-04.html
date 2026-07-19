@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>inDriver Redesign — UX Case Study — Alaa Soltan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: { extend: {
+      colors: { cream:'#F7F3EC', paper:'#FBFAF7', fog:'#E7E2D8', stone:'#B9B2A3', charcoal:'#221F1C', ink:'#171512', moss:'#5B6E5B', beige:'#D8CBB4', rust:'#A8613F' },
+      maxWidth: { content: '1280px' }
+    } }
+  }
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="antialiased">
+<div class="grain" aria-hidden="true"></div>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-charcoal focus:text-cream focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+
+<header class="sticky top-0 z-30 border-b border-charcoal/10 dark:border-cream/10 bg-cream/80 dark:bg-ink/80 backdrop-blur-md">
+  <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 flex h-16 md:h-20 items-center justify-between">
+    <a href="index.html" class="font-display text-lg tracking-tight text-charcoal dark:text-cream">Alaa Soltan</a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a data-nav-link href="about.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">About</a>
+      <a data-nav-link href="work.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Work</a>
+      <a data-nav-link href="learning.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Learning</a>
+      <a data-nav-link href="resume.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Resume</a>
+      <a data-nav-link href="contact.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Contact</a>
+      <button data-theme-toggle aria-label="Toggle dark mode" class="h-9 w-9 flex items-center justify-center rounded-full border border-charcoal/20 dark:border-cream/20 text-charcoal dark:text-cream hover:bg-charcoal/5 dark:hover:bg-cream/10"></button>
+    </nav>
+    <div class="flex items-center gap-3 md:hidden">
+      <button data-theme-toggle aria-label="Toggle dark mode" class="h-9 w-9 flex items-center justify-center rounded-full border border-charcoal/20 dark:border-cream/20 text-charcoal dark:text-cream"></button>
+      <button data-menu-toggle aria-label="Open menu" aria-expanded="false" class="h-9 w-9 flex items-center justify-center text-charcoal dark:text-cream">
+        <svg data-menu-icon width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg data-menu-icon width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" class="hidden"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="md:hidden border-t border-charcoal/10 dark:border-cream/10 bg-cream dark:bg-ink">
+    <div class="mx-auto w-full max-w-content px-6 py-4 flex flex-col gap-1">
+      <a href="about.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">About</a>
+      <a href="work.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Work</a>
+      <a href="learning.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Learning</a>
+      <a href="resume.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Resume</a>
+      <a href="contact.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <article>
+    <section class="bg-gradient-to-br from-stone/30 via-fog to-cream py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal">
+          <a href="work.html" class="mb-8 inline-flex items-center gap-2 text-charcoal underline-grow">← Back to all work</a>
+          <p class="mt-6 font-mono text-xs uppercase tracking-widest text-charcoal/60">UX Case Study — Ride-Hailing · 2022</p>
+          <img src="assets/img/project-04/cover.svg" alt="inDriver Redesign cover illustration" class="mt-6 w-full max-w-2xl rounded-2xl border border-charcoal/10 shadow-sm">
+          <h1 class="mt-6 max-w-3xl text-balance font-display text-display-lg text-charcoal">inDriver Redesign — UX Case Study</h1>
+          <p class="mt-6 max-w-2xl text-lg text-charcoal/70">A team usability study that found — and validated fixes for — the three friction points keeping frequent riders from trusting inDriver&rsquo;s peer-to-peer fare-setting model.</p>
+          <div class="mt-8 flex flex-wrap gap-2">
+            <span class="rounded-full border border-charcoal/20 bg-cream/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-charcoal/70">Usability Testing</span>
+            <span class="rounded-full border border-charcoal/20 bg-cream/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-charcoal/70">Team Project</span>
+            <span class="rounded-full border border-charcoal/20 bg-cream/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-charcoal/70">Ride-Hailing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-b border-charcoal/10 dark:border-cream/10 py-14">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-8 sm:grid-cols-3">
+        <div class="reveal"><p class="font-mono text-[11px] uppercase tracking-widest text-stone">Participants</p><p class="mt-2 text-sm text-charcoal/80 dark:text-cream/80">Round 1: 7 frequent users, age 20–35, Cairo &amp; Alexandria. Round 2 (validation): 5 users from the same criteria.</p></div>
+        <div class="reveal reveal-delay-1"><p class="font-mono text-[11px] uppercase tracking-widest text-stone">Timeline</p><p class="mt-2 text-sm text-charcoal/80 dark:text-cream/80">Six phases across a double-diamond process; published to Behance in January 2022.</p></div>
+        <div class="reveal reveal-delay-2"><p class="font-mono text-[11px] uppercase tracking-widest text-stone">Methods</p><p class="mt-2 text-sm text-charcoal/80 dark:text-cream/80">Usability Testing, Strategy Board, Journey Mapping, Iterative Prototyping</p></div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">The Challenge</p>
+          <p class="mt-4 max-w-md text-xl text-charcoal dark:text-cream">Find and resolve the usability issues frequent riders hit in inDriver&rsquo;s ride-booking flow — then prove the fixes actually worked through a second round of testing, not just a redesign.</p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">Business Context</p>
+          <p class="mt-4 max-w-md text-xl text-charcoal dark:text-cream">inDriver began as a group negotiating fares directly, in protest of a centralized taxi monopoly, and grew into a peer-to-peer platform built on that principle. As a 5-person UX team, we set out to find where that promise broke down in the booking experience and fix it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-paper dark:bg-charcoal/20 py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Research Goals</h2>
+          <ul class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Understand the challenges frequent users face across the ride-booking flow</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Map each problem to an opportunity, target user, and measurable success metric</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Validate proposed solutions with a second, independent round of usability testing</li>
+          </ul>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Research Questions</h2>
+          <ul class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>Where in the booking flow do frequent users lose confidence or drop off?</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>Can users effectively compare multiple ride offers before choosing one?</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>Do users understand their route and feel safe during the trip?</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>Are users aware they can set or adjust their own fare before requesting a ride?</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal">
+          <p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">Process</p>
+          <h2 class="mt-4 max-w-xl text-balance font-display text-display-md text-charcoal dark:text-cream">How the research unfolded</h2>
+        </div>
+        <div class="mt-14 grid gap-6 md:grid-cols-4">
+          <div class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">01</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Understand</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Round 1 testing: 7 frequent users completed a 15&ndash;20 minute booking task while the team screenshotted, logged comments, and tagged emotional state.</p></div>
+          <div class="reveal reveal-delay-1 rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">02</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Define</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Synthesized findings into a strategy board mapping each problem to an opportunity, target user, and success metric.</p></div>
+          <div class="reveal reveal-delay-2 rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">03</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Ideate &amp; Decide</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Sketched and reviewed multiple solutions per problem as a team, selecting the clearest version of each.</p></div>
+          <div class="reveal reveal-delay-3 rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">04</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Build &amp; Validate</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Built a Figma design system and prototype, then ran a second usability round with 5 users to confirm the fixes worked.</p></div>
+        </div>
+        <div class="mt-14 grid gap-6 sm:grid-cols-2">
+          <figure class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-cream dark:bg-ink">
+            <img src="assets/img/project-04/design-thinking-process.png" alt="Understand, Define, Ideate, Decide, Build process icons" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Design thinking process</figcaption>
+          </figure>
+          <figure class="reveal reveal-delay-1 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-paper dark:bg-charcoal/30">
+            <img src="assets/img/project-04/wireframe-route-sketches.png" alt="Wireframe sketches exploring route-visibility solutions" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Route-visibility wireframe sketches</figcaption>
+          </figure>
+        </div>
+        <figure class="reveal reveal-delay-2 mt-6 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-paper dark:bg-charcoal/30">
+          <img src="assets/img/project-04/final-ui-screens.png" alt="Final booking flow UI screens" class="w-full object-contain">
+          <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Final UI screens</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="bg-paper dark:bg-charcoal/20 py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal"><p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">Insights &amp; Key Findings</p></div>
+        <div class="mt-10 grid gap-6 lg:grid-cols-2">
+          <div class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 bg-cream dark:bg-ink p-8">
+            <h3 class="font-display text-xl text-charcoal dark:text-cream">Insights</h3>
+            <ul class="mt-4 space-y-3 text-sm text-charcoal/75 dark:text-cream/75">
+              <li>Frequent users could see ride offers but not compare them — the original comparison window didn&rsquo;t leave enough time to evaluate multiple options.</li>
+              <li>2 of 7 users couldn&rsquo;t tell where their ride was actually going, because the map didn&rsquo;t show the route path — a safety concern, not just a convenience gap.</li>
+              <li>Several users didn&rsquo;t realize inDriver lets them set their own fare before requesting a ride — its core differentiator was going unused.</li>
+              <li>In the validation round, 5 of 5 users noticed and appreciated the redesigned fare-setting button immediately, calling it clearer &ldquo;especially for older people.&rdquo;</li>
+            </ul>
+          </div>
+          <div class="reveal reveal-delay-1 space-y-4">
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 01</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">The inability to compare between all offers</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">We increased the comparison window by 10 seconds — enough to compare up to 5 offers at roughly 8 seconds each.</p></div>
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 02</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">Missing route visibility</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">We added a visible route line so users can see exactly where they&rsquo;re going before and during the trip.</p></div>
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 03</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">Fare-setting awareness gap</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">A redesigned, higher-contrast &ldquo;set your price&rdquo; button fixed this — validated at 5 of 5 in round two.</p></div>
+          </div>
+        </div>
+        <figure class="reveal reveal-delay-2 mt-10 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-cream dark:bg-ink">
+          <img src="assets/img/project-04/validation-results-table.png" alt="Table comparing Round 1 and Round 2 usability results per pain point" class="w-full object-contain">
+          <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Round 1 vs. Round 2 — pain points resolved</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Recommendations</h2>
+          <ol class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">01</span>Keep the offer-comparison window long enough for the maximum number of offers shown</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">02</span>Always show the live route path on both the booking and in-ride map screens</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">03</span>Make the fare-setting control visually distinct and high-contrast, not a secondary button</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">04</span>Expand future research into ride evaluation — star-only ratings don&rsquo;t capture written feedback</li>
+          </ol>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Impact</h2>
+          <p class="mt-6 rounded-2xl bg-moss/10 dark:bg-beige/10 p-6 text-lg text-charcoal dark:text-cream">Round 2 testing showed every priority pain point drop sharply: offer-comparison complaints fell from 3 of 7 to 1 of 5 users, route-safety complaints from 2 of 7 to 0 of 5, and fare-awareness complaints from 1 of 7 to 0 of 5. The strategy-board approach became the template the team reused to scope the next round of research.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-paper dark:bg-charcoal/20 py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Reflection</h2>
+          <p class="mt-6 max-w-md text-charcoal/75 dark:text-cream/75">Running a second, smaller usability round purely to validate our fixes — rather than assuming the redesign worked — was the most valuable part of the process: it turned &ldquo;we think this is better&rdquo; into &ldquo;5 of 5 users noticed and preferred it.&rdquo;</p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Lessons Learned</h2>
+          <ul class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>A strategy board pairing every problem with a target user and a measurable metric made it easier for a 5-person team to prioritize fixes.</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Timing constraints, like an 8-second-per-offer window, are easy to overlook until you watch real users run out of time mid-decision.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal">
+          <p class="font-mono text-xs uppercase tracking-widest text-stone">Next project</p>
+          <a href="work-project-05.html" class="group mt-4 flex items-center justify-between gap-6 border-b border-charcoal/10 dark:border-cream/10 pb-8">
+            <h2 class="font-display text-4xl md:text-6xl text-charcoal dark:text-cream group-hover:text-moss dark:group-hover:text-beige">Aydi Settlement Reports</h2>
+            <span class="font-mono text-xs uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Research Case Study — AgriTech</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer class="border-t border-charcoal/10 dark:border-cream/10 bg-cream dark:bg-ink py-14">
+  <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-10">
+      <div>
+        <p class="font-display text-3xl text-charcoal dark:text-cream">Let&rsquo;s make sense of it together.</p>
+        <a href="contact.html" class="mt-3 inline-block font-mono text-xs uppercase tracking-widest text-rust dark:text-beige underline-grow">Get in touch</a>
+      </div>
+      <div class="flex flex-wrap gap-x-10 gap-y-4">
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-stone">Site</span>
+          <a href="about.html" class="text-sm text-charcoal/80 dark:text-cream/80">About</a>
+          <a href="work.html" class="text-sm text-charcoal/80 dark:text-cream/80">Work</a>
+          <a href="learning.html" class="text-sm text-charcoal/80 dark:text-cream/80">Learning</a>
+          <a href="resume.html" class="text-sm text-charcoal/80 dark:text-cream/80">Resume</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-stone">Elsewhere</span>
+          <a href="mailto:aalaa.sultan@gmail.com" class="text-sm text-charcoal/80 dark:text-cream/80">Email</a>
+          <a href="https://www.linkedin.com/in/alaa-soltan-bab301168/" target="_blank" rel="noreferrer" class="text-sm text-charcoal/80 dark:text-cream/80">LinkedIn</a>
+          <a href="https://www.behance.net/aalaasultan11d2" target="_blank" rel="noreferrer" class="text-sm text-charcoal/80 dark:text-cream/80">Behance</a>
+          <a href="resume.html" class="text-sm text-charcoal/80 dark:text-cream/80">Resume (PDF)</a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-14 border-t border-charcoal/10 dark:border-cream/10 pt-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-xs text-charcoal/50 dark:text-cream/50">
+      <p>© 2026 Alaa Soltan. Senior UX Researcher.</p>
+      <p>Designed &amp; built with care.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

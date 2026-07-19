@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khazna — App Revamp — Alaa Soltan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: { extend: {
+      colors: { cream:'#F7F3EC', paper:'#FBFAF7', fog:'#E7E2D8', stone:'#B9B2A3', charcoal:'#221F1C', ink:'#171512', moss:'#5B6E5B', beige:'#D8CBB4', rust:'#A8613F' },
+      maxWidth: { content: '1280px' }
+    } }
+  }
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="antialiased">
+<div class="grain" aria-hidden="true"></div>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-charcoal focus:text-cream focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+
+<header class="sticky top-0 z-30 border-b border-charcoal/10 dark:border-cream/10 bg-cream/80 dark:bg-ink/80 backdrop-blur-md">
+  <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 flex h-16 md:h-20 items-center justify-between">
+    <a href="index.html" class="font-display text-lg tracking-tight text-charcoal dark:text-cream">Alaa Soltan</a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a data-nav-link href="about.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">About</a>
+      <a data-nav-link href="work.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Work</a>
+      <a data-nav-link href="learning.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Learning</a>
+      <a data-nav-link href="resume.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Resume</a>
+      <a data-nav-link href="contact.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Contact</a>
+      <button data-theme-toggle aria-label="Toggle dark mode" class="h-9 w-9 flex items-center justify-center rounded-full border border-charcoal/20 dark:border-cream/20 text-charcoal dark:text-cream hover:bg-charcoal/5 dark:hover:bg-cream/10"></button>
+    </nav>
+    <div class="flex items-center gap-3 md:hidden">
+      <button data-theme-toggle aria-label="Toggle dark mode" class="h-9 w-9 flex items-center justify-center rounded-full border border-charcoal/20 dark:border-cream/20 text-charcoal dark:text-cream"></button>
+      <button data-menu-toggle aria-label="Open menu" aria-expanded="false" class="h-9 w-9 flex items-center justify-center text-charcoal dark:text-cream">
+        <svg data-menu-icon width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg data-menu-icon width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" class="hidden"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="md:hidden border-t border-charcoal/10 dark:border-cream/10 bg-cream dark:bg-ink">
+    <div class="mx-auto w-full max-w-content px-6 py-4 flex flex-col gap-1">
+      <a href="about.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">About</a>
+      <a href="work.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Work</a>
+      <a href="learning.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Learning</a>
+      <a href="resume.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Resume</a>
+      <a href="contact.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <article>
+    <section class="bg-gradient-to-br from-beige via-fog to-cream py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal">
+          <a href="work.html" class="mb-8 inline-flex items-center gap-2 text-charcoal underline-grow">← Back to all work</a>
+          <p class="mt-6 font-mono text-xs uppercase tracking-widest text-charcoal/60">Research Case Study — FinTech · 2025</p>
+          <img src="assets/img/project-01/cover.svg" alt="Khazna App Revamp cover illustration" class="mt-6 w-full max-w-2xl rounded-2xl border border-charcoal/10 shadow-sm">
+          <h1 class="mt-6 max-w-3xl text-balance font-display text-display-lg text-charcoal">Khazna — App Revamp</h1>
+          <p class="mt-6 max-w-2xl text-lg text-charcoal/70">A qualitative deep-dive into why a trusted salary-advance app struggles to grow beyond one feature — and what it would take to become a daily financial companion.</p>
+          <div class="mt-8 flex flex-wrap gap-2">
+            <span class="rounded-full border border-charcoal/20 bg-cream/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-charcoal/70">Qualitative Research</span>
+            <span class="rounded-full border border-charcoal/20 bg-cream/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-charcoal/70">In-Depth Interviews</span>
+            <span class="rounded-full border border-charcoal/20 bg-cream/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-charcoal/70">FinTech</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-b border-charcoal/10 dark:border-cream/10 py-14">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-8 sm:grid-cols-3">
+        <div class="reveal"><p class="font-mono text-[11px] uppercase tracking-widest text-stone">Participants</p><p class="mt-2 text-sm text-charcoal/80 dark:text-cream/80">21 participants, in-person, Egyptian Arabic — 16 regular users (2+ services), 3 single-use, 2 newly activated.</p></div>
+        <div class="reveal reveal-delay-1"><p class="font-mono text-[11px] uppercase tracking-widest text-stone">Timeline</p><p class="mt-2 text-sm text-charcoal/80 dark:text-cream/80">Interviews conducted December 2025, synthesized into prioritized UX recommendations.</p></div>
+        <div class="reveal reveal-delay-2"><p class="font-mono text-[11px] uppercase tracking-widest text-stone">Methods</p><p class="mt-2 text-sm text-charcoal/80 dark:text-cream/80">In-Depth Interviews (IDIs), Behavioral Flow Exploration, Journey-Based Questioning, Thematic Analysis</p></div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">The Challenge</p>
+          <p class="mt-4 max-w-md text-xl text-charcoal dark:text-cream">How can Khazna evolve from a functional emergency tool into a primary financial app with higher multi-feature engagement, stronger retention, and increased perceived value?</p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">Business Context</p>
+          <p class="mt-4 max-w-md text-xl text-charcoal dark:text-cream">Khazna had strong trust for Salary Advance, but low BNPL adoption, bill-payment drop-offs, DBR confusion, competitive pressure, and technical friction kept engagement concentrated on one feature — capping lifetime value and retention.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-paper dark:bg-charcoal/20 py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Research Goals</h2>
+          <ul class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Improve discoverability of underused features</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Reduce friction in BNPL and bill-payment journeys</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Clarify financial terminology (DBR, monthly dues, installments)</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Increase BNPL and bill payment adoption</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Strengthen long-term, multi-feature engagement</li>
+          </ul>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Research Questions</h2>
+          <ul class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>Where do users hit friction across SA, BNPL, card, and bill payments?</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>How do users interpret terminology like DBR and monthly dues?</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>What builds — or breaks — trust at key moments in the journey?</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>What motivates deeper engagement beyond Salary Advance?</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>How does the experience compare to competitors like Premium?</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal">
+          <p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">Process</p>
+          <h2 class="mt-4 max-w-xl text-balance font-display text-display-md text-charcoal dark:text-cream">How the research unfolded</h2>
+        </div>
+        <div class="mt-14 grid gap-6 md:grid-cols-4">
+          <div class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">01</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Discovery</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Defined research goals with stakeholders, designed a semi-structured interview guide, and segmented participants.</p></div>
+          <div class="reveal reveal-delay-1 rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">02</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Fieldwork</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">21 in-person, semi-structured interviews in Egyptian Arabic — real scenarios, real terminology, in users&rsquo; own words.</p></div>
+          <div class="reveal reveal-delay-2 rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">03</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Synthesis</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Behavioral patterns and friction themes synthesized into thematic clusters and UX writing gaps.</p></div>
+          <div class="reveal reveal-delay-3 rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">04</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Delivery</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Findings translated into prioritized recommendations and structured into actionable revamp initiatives.</p></div>
+        </div>
+        <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="reveal aspect-video flex items-center justify-center rounded-2xl border border-dashed border-charcoal/20 dark:border-cream/20 bg-paper dark:bg-charcoal/30"><span class="px-6 text-center font-mono text-xs uppercase tracking-widest text-charcoal/40 dark:text-cream/40">Interview guide / discussion guide</span></div>
+          <div class="reveal reveal-delay-1 aspect-video flex items-center justify-center rounded-2xl border border-dashed border-charcoal/20 dark:border-cream/20 bg-paper dark:bg-charcoal/30"><span class="px-6 text-center font-mono text-xs uppercase tracking-widest text-charcoal/40 dark:text-cream/40">Thematic cluster / synthesis board</span></div>
+          <div class="reveal reveal-delay-2 aspect-video flex items-center justify-center rounded-2xl border border-dashed border-charcoal/20 dark:border-cream/20 bg-paper dark:bg-charcoal/30"><span class="px-6 text-center font-mono text-xs uppercase tracking-widest text-charcoal/40 dark:text-cream/40">Participant segmentation chart</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-paper dark:bg-charcoal/20 py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal"><p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">Insights &amp; Key Findings</p></div>
+        <div class="mt-10 grid gap-6 lg:grid-cols-2">
+          <div class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 bg-cream dark:bg-ink p-8">
+            <h3 class="font-display text-xl text-charcoal dark:text-cream">Insights</h3>
+            <ul class="mt-4 space-y-3 text-sm text-charcoal/75 dark:text-cream/75">
+              <li>&ldquo;Khazna is trusted (75–100%) — but not explored.&rdquo;</li>
+              <li>&ldquo;Users understand outcomes, not mechanics&rdquo; behind DBR and limits.</li>
+              <li>&ldquo;BNPL friction is not only about price — it is about flow efficiency and transparency.&rdquo;</li>
+              <li>Bill payments could drive habitual use, but cash preference and system failures hold adoption back.</li>
+              <li>11 of 16 regular users struggled with DBR; 9 of 16 couldn&rsquo;t distinguish dues from payments.</li>
+            </ul>
+          </div>
+          <div class="reveal reveal-delay-1 space-y-4">
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 01</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">Trusted but unexplored</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">The home page lacks dynamic triggers that would surface BNPL, dues, or limits.</p></div>
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 02</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">Terminology creates cognitive load</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">Most users learn DBR and dues/payments distinctions by trial and error, not in-product explanation.</p></div>
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 03</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">BNPL loses on flow, not just price</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">Hidden offers, a slow merchant-code flow, and no early installment calculator push users to competitors.</p></div>
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 04</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">Reliability erodes perceived trust</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">Half of participants hit payment failures, outages, or delays — brand trust stays high, usage confidence drops.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Recommendations</h2>
+          <ol class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">01</span>Redesign the home page for dynamic, contextual engagement triggers</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">02</span>Simplify DBR and financial terminology in-product</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">03</span>Prioritize an early, visible installment calculator for BNPL</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">04</span>Optimize the BNPL flow, including the merchant-code step</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">05</span>Redesign error messaging to protect reliability perception</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">06</span>Introduce a proactive notification strategy (offers, limits, cashback)</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">07</span>Improve transparency around limit changes</li>
+          </ol>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Impact</h2>
+          <p class="mt-6 rounded-2xl bg-moss/10 dark:bg-beige/10 p-6 text-lg text-charcoal dark:text-cream">Directly informed seven revamp initiatives, clarified cross-sell barriers, and surfaced a revenue opportunity in BNPL visibility. Findings fed a KPI framework across engagement, behavioral, product, and trust metrics to track the revamp&rsquo;s success.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-paper dark:bg-charcoal/20 py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Reflection</h2>
+          <p class="mt-6 max-w-md text-charcoal/75 dark:text-cream/75">Keeping scope tightly bounded — experience evaluation, UX writing, discoverability, and communication, explicitly excluding technical implementation and pricing — kept a purely qualitative study fast and actionable for a product team that already had strong analytics but was missing the &ldquo;why&rdquo; behind the numbers.</p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Lessons Learned</h2>
+          <ul class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Segmenting by regular, single-use, and newly activated users separated early-stage confusion from long-term friction.</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Asking users to narrate real scenarios in their own words surfaced terminology gaps a usability script would have missed.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal">
+          <p class="font-mono text-xs uppercase tracking-widest text-stone">Next project</p>
+          <a href="work-project-02.html" class="group mt-4 flex items-center justify-between gap-6 border-b border-charcoal/10 dark:border-cream/10 pb-8">
+            <h2 class="font-display text-4xl md:text-6xl text-charcoal dark:text-cream group-hover:text-moss dark:group-hover:text-beige">Khazna BNPL — Split vs. Installments</h2>
+            <span class="font-mono text-xs uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Research Case Study — FinTech</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer class="border-t border-charcoal/10 dark:border-cream/10 bg-cream dark:bg-ink py-14">
+  <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-10">
+      <div>
+        <p class="font-display text-3xl text-charcoal dark:text-cream">Let&rsquo;s make sense of it together.</p>
+        <a href="contact.html" class="mt-3 inline-block font-mono text-xs uppercase tracking-widest text-rust dark:text-beige underline-grow">Get in touch</a>
+      </div>
+      <div class="flex flex-wrap gap-x-10 gap-y-4">
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-stone">Site</span>
+          <a href="about.html" class="text-sm text-charcoal/80 dark:text-cream/80">About</a>
+          <a href="work.html" class="text-sm text-charcoal/80 dark:text-cream/80">Work</a>
+          <a href="learning.html" class="text-sm text-charcoal/80 dark:text-cream/80">Learning</a>
+          <a href="resume.html" class="text-sm text-charcoal/80 dark:text-cream/80">Resume</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-stone">Elsewhere</span>
+          <a href="mailto:aalaa.sultan@gmail.com" class="text-sm text-charcoal/80 dark:text-cream/80">Email</a>
+          <a href="https://www.linkedin.com/in/alaa-soltan-bab301168/" target="_blank" rel="noreferrer" class="text-sm text-charcoal/80 dark:text-cream/80">LinkedIn</a>
+          <a href="https://www.behance.net/aalaasultan11d2" target="_blank" rel="noreferrer" class="text-sm text-charcoal/80 dark:text-cream/80">Behance</a>
+          <a href="resume.html" class="text-sm text-charcoal/80 dark:text-cream/80">Resume (PDF)</a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-14 border-t border-charcoal/10 dark:border-cream/10 pt-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-xs text-charcoal/50 dark:text-cream/50">
+      <p>© 2026 Alaa Soltan. Senior UX Researcher.</p>
+      <p>Designed &amp; built with care. Placeholder content — assets pending.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

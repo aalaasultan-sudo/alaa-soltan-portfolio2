@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aydi Settlement Reports — Usability & Field Study — Alaa Soltan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: { extend: {
+      colors: { cream:'#F7F3EC', paper:'#FBFAF7', fog:'#E7E2D8', stone:'#B9B2A3', charcoal:'#221F1C', ink:'#171512', moss:'#5B6E5B', beige:'#D8CBB4', rust:'#A8613F' },
+      maxWidth: { content: '1280px' }
+    } }
+  }
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="antialiased">
+<div class="grain" aria-hidden="true"></div>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-charcoal focus:text-cream focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+
+<header class="sticky top-0 z-30 border-b border-charcoal/10 dark:border-cream/10 bg-cream/80 dark:bg-ink/80 backdrop-blur-md">
+  <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 flex h-16 md:h-20 items-center justify-between">
+    <a href="index.html" class="font-display text-lg tracking-tight text-charcoal dark:text-cream">Alaa Soltan</a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a data-nav-link href="about.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">About</a>
+      <a data-nav-link href="work.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Work</a>
+      <a data-nav-link href="learning.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Learning</a>
+      <a data-nav-link href="resume.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Resume</a>
+      <a data-nav-link href="contact.html" class="font-mono text-xs uppercase tracking-widest text-charcoal/70 dark:text-cream/70 underline-grow hover:text-charcoal dark:hover:text-cream">Contact</a>
+      <button data-theme-toggle aria-label="Toggle dark mode" class="h-9 w-9 flex items-center justify-center rounded-full border border-charcoal/20 dark:border-cream/20 text-charcoal dark:text-cream hover:bg-charcoal/5 dark:hover:bg-cream/10"></button>
+    </nav>
+    <div class="flex items-center gap-3 md:hidden">
+      <button data-theme-toggle aria-label="Toggle dark mode" class="h-9 w-9 flex items-center justify-center rounded-full border border-charcoal/20 dark:border-cream/20 text-charcoal dark:text-cream"></button>
+      <button data-menu-toggle aria-label="Open menu" aria-expanded="false" class="h-9 w-9 flex items-center justify-center text-charcoal dark:text-cream">
+        <svg data-menu-icon width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg data-menu-icon width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" class="hidden"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="md:hidden border-t border-charcoal/10 dark:border-cream/10 bg-cream dark:bg-ink">
+    <div class="mx-auto w-full max-w-content px-6 py-4 flex flex-col gap-1">
+      <a href="about.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">About</a>
+      <a href="work.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Work</a>
+      <a href="learning.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Learning</a>
+      <a href="resume.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Resume</a>
+      <a href="contact.html" class="py-3 font-display text-2xl text-charcoal dark:text-cream">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <article>
+    <section class="bg-gradient-to-br from-moss/35 via-fog to-cream py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal">
+          <a href="work.html" class="mb-8 inline-flex items-center gap-2 text-charcoal underline-grow">← Back to all work</a>
+          <p class="mt-6 font-mono text-xs uppercase tracking-widest text-charcoal/60">Research Case Study — AgriTech · 2022</p>
+          <img src="assets/img/project-05/cover.svg" alt="Aydi Settlement Reports cover illustration" class="mt-6 w-full max-w-2xl rounded-2xl border border-charcoal/10 shadow-sm">
+          <h1 class="mt-6 max-w-3xl text-balance font-display text-display-lg text-charcoal">Aydi Settlement Reports — Usability &amp; Field Study</h1>
+          <p class="mt-6 max-w-2xl text-lg text-charcoal/70">Field visits to three farm-management companies to find out why a beta automatic-settlement feature scored well on usability but poorly on trust — and what it would take to replace manual reports for good.</p>
+          <div class="mt-8 flex flex-wrap gap-2">
+            <span class="rounded-full border border-charcoal/20 bg-cream/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-charcoal/70">Field Research</span>
+            <span class="rounded-full border border-charcoal/20 bg-cream/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-charcoal/70">Usability Testing</span>
+            <span class="rounded-full border border-charcoal/20 bg-cream/60 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-charcoal/70">AgriTech</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-b border-charcoal/10 dark:border-cream/10 py-14">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-8 sm:grid-cols-3">
+        <div class="reveal"><p class="font-mono text-[11px] uppercase tracking-widest text-stone">Participants</p><p class="mt-2 text-sm text-charcoal/80 dark:text-cream/80">Planned 25 interviews across 5 companies; 7 completed across 3 (A, B, C) — 85.7% accountants, 14.3% workforce specialists.</p></div>
+        <div class="reveal reveal-delay-1"><p class="font-mono text-[11px] uppercase tracking-widest text-stone">Timeline</p><p class="mt-2 text-sm text-charcoal/80 dark:text-cream/80">Nov 23 – Dec 1, 2022: proposal, three field visits, analysis, and presentation.</p></div>
+        <div class="reveal reveal-delay-2"><p class="font-mono text-[11px] uppercase tracking-widest text-stone">Methods</p><p class="mt-2 text-sm text-charcoal/80 dark:text-cream/80">Semi-Structured Interviews, Focus Groups, Field Template Collection, App-vs-Manual Comparison</p></div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">The Challenge</p>
+          <p class="mt-4 max-w-md text-xl text-charcoal dark:text-cream">Aydi&rsquo;s beta weekly settlement reports were being emailed to farm clients as static exports. The team needed to know whether accountants and farm managers could actually use them, trust their numbers, and get their real settlement needs met.</p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">Business Context</p>
+          <p class="mt-4 max-w-md text-xl text-charcoal dark:text-cream">Enhancing the automatic settlement feature meant sitting with the accountants and managers actually reconciling settlements every week, across companies with different crops, team structures, and cash-out cycles.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-paper dark:bg-charcoal/20 py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Research Goals</h2>
+          <ul class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Identify the current usability score</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Identify the customer satisfaction score</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Identify the main challenges</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Further understand the current settlement cycle and offline reports</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Collect the required enhancements</li>
+          </ul>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Research Questions</h2>
+          <ul class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>How usable and satisfying is the beta report for the accountants and managers who rely on it?</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>What offline workarounds are teams still using instead of the in-app reports?</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>Where does the automatic settlement calculation break down or lose clients&rsquo; trust?</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-rust"></span>What would make settlements accurate enough to replace manual tracking entirely?</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal">
+          <p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">Process</p>
+          <h2 class="mt-4 max-w-xl text-balance font-display text-display-md text-charcoal dark:text-cream">How the research unfolded</h2>
+        </div>
+        <div class="mt-14 grid gap-6 md:grid-cols-4">
+          <div class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">01</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Planning</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Wrote the research proposal, scheduled field visits, and designed the interview guide for accountants.</p></div>
+          <div class="reveal reveal-delay-1 rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">02</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Field Visits</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Visited three companies over four days, running focus groups and interviews on-site, collecting physical templates.</p></div>
+          <div class="reveal reveal-delay-2 rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">03</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Comparative Analysis</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Compared each company&rsquo;s manual settlement process against the app&rsquo;s automatic output.</p></div>
+          <div class="reveal reveal-delay-3 rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-display text-2xl text-stone">04</span><h3 class="mt-3 font-display text-lg text-charcoal dark:text-cream">Synthesis &amp; Delivery</h3><p class="mt-2 text-sm text-charcoal/70 dark:text-cream/70">Grouped findings into requirements, layout, calculation logic, and future opportunities.</p></div>
+        </div>
+
+        <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <figure class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-paper dark:bg-charcoal/30">
+            <img src="assets/img/project-05/onground-orchard-sign.jpg" alt="Orchard plot signage at a client farm" class="w-full h-48 object-cover">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">On-ground — orchard plot signage</figcaption>
+          </figure>
+          <figure class="reveal reveal-delay-1 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-paper dark:bg-charcoal/30">
+            <img src="assets/img/project-05/onground-citrus-tree.jpg" alt="Citrus tree with fruit at a client farm" class="w-full h-48 object-cover">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">On-ground — citrus in season</figcaption>
+          </figure>
+          <figure class="reveal reveal-delay-2 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-paper dark:bg-charcoal/30">
+            <img src="assets/img/project-05/onground-harvest-truck.jpg" alt="Truck loaded with harvest crates" class="w-full h-48 object-cover">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">On-ground — harvest logistics</figcaption>
+          </figure>
+        </div>
+
+        <div class="mt-6 grid gap-6 sm:grid-cols-2">
+          <figure class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-cream dark:bg-ink">
+            <img src="assets/img/project-05/interviews-per-company.png" alt="Number of interviews conducted per company" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Interviews per company (7 total)</figcaption>
+          </figure>
+          <figure class="reveal reveal-delay-1 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-cream dark:bg-ink">
+            <img src="assets/img/project-05/interviewee-titles.png" alt="Breakdown of interviewee job titles" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Interviewee titles — 85.7% accountants</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-paper dark:bg-charcoal/20 py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal"><p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">Insights &amp; Key Findings</p></div>
+        <div class="mt-10 grid gap-6 lg:grid-cols-2">
+          <div class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 bg-cream dark:bg-ink p-8">
+            <h3 class="font-display text-xl text-charcoal dark:text-cream">Insights</h3>
+            <ul class="mt-4 space-y-3 text-sm text-charcoal/75 dark:text-cream/75">
+              <li>Usability scored 7.5/10 (Good) but satisfaction only 5.7/10 (OK) — the beta reports were functional but not yet trusted or loved.</li>
+              <li>71.4% of settlement mismatches traced back to manual data-entry errors; the remaining 28.6% had no way to compare app output against their own records at all.</li>
+              <li>Each company ran its own settlement cycle — A and B weekly, C bi-weekly — so &ldquo;the&rdquo; settlement cycle didn&rsquo;t exist; three did.</li>
+              <li>Clients weren&rsquo;t asking for a nicer report — they were asking for it to match how they already work.</li>
+              <li>Company A had independently sketched a settlement table almost identical to Aydi&rsquo;s intended schema, validating the underlying data model.</li>
+            </ul>
+          </div>
+          <div class="reveal reveal-delay-1 space-y-4">
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 01</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">Manual entry breaks trust in the numbers</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">71.4% of settlement inaccuracies came from manual entry mistakes, not the automatic calculation itself.</p></div>
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 02</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">One report doesn&rsquo;t fit three settlement cycles</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">Different cash-out timing and approval chains meant a single static format couldn&rsquo;t serve all three companies.</p></div>
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 03</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">Missing fields block adoption entirely</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">Without a Plot Number, per-instance costs, and a formal stamped bill, clients couldn&rsquo;t use the report for compliance.</p></div>
+            <div class="rounded-2xl border border-charcoal/10 dark:border-cream/10 p-6"><span class="font-mono text-[11px] uppercase tracking-widest text-stone">Finding 04</span><h4 class="mt-1 font-display text-lg text-charcoal dark:text-cream">Terminology mismatch adds friction</h4><p class="mt-1 text-sm text-charcoal/70 dark:text-cream/70">App terms like &ldquo;target&rdquo; and &ldquo;additional&rdquo; forced a mental translation step on every report.</p></div>
+          </div>
+        </div>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <figure class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-cream dark:bg-ink">
+            <img src="assets/img/project-05/usability-score.jpg" alt="Total usability score: 7.5, Good" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Usability score — 7.5</figcaption>
+          </figure>
+          <figure class="reveal reveal-delay-1 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-cream dark:bg-ink">
+            <img src="assets/img/project-05/satisfaction-score.jpg" alt="Total satisfaction score: 5.7, OK" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Satisfaction score — 5.7</figcaption>
+          </figure>
+          <figure class="reveal reveal-delay-2 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-cream dark:bg-ink">
+            <img src="assets/img/project-05/settlement-accuracy.png" alt="Aydi settlement accuracy breakdown" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Settlement accuracy breakdown</figcaption>
+          </figure>
+          <figure class="reveal reveal-delay-3 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-cream dark:bg-ink">
+            <img src="assets/img/project-05/settlement-cycle-time.png" alt="Settlement cycle time by company" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Settlement cycle time by company</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal">
+          <p class="font-mono text-xs uppercase tracking-widest text-rust dark:text-beige">Field Artifacts</p>
+          <h2 class="mt-4 max-w-xl text-balance font-display text-display-md text-charcoal dark:text-cream">What clients were already using</h2>
+          <p class="mt-4 max-w-2xl text-charcoal/70 dark:text-cream/70">Two companies handed over the handwritten sheets they were already using to track settlements by hand — direct evidence of the report structure clients actually needed.</p>
+        </div>
+        <div class="mt-10 grid gap-6 sm:grid-cols-2">
+          <figure class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-paper dark:bg-charcoal/30">
+            <img src="assets/img/project-05/suggested-format-company-b.jpg" alt="Handwritten settlement format suggested by Company B" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Company B&rsquo;s handwritten format</figcaption>
+          </figure>
+          <figure class="reveal reveal-delay-1 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-paper dark:bg-charcoal/30">
+            <img src="assets/img/project-05/suggested-format-company-c.jpg" alt="Handwritten settlement format suggested by Company C" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Company C&rsquo;s handwritten format</figcaption>
+          </figure>
+        </div>
+        <figure class="reveal reveal-delay-2 mt-6 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-paper dark:bg-charcoal/30">
+          <img src="assets/img/project-05/settlement-life-mapping.jpg" alt="Company A settlement process flow, from workforce document to final settlement and cash-out" class="w-full object-contain">
+          <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Company A&rsquo;s current settlement process, mapped end to end</figcaption>
+        </figure>
+        <div class="mt-6 grid gap-6 sm:grid-cols-2">
+          <figure class="reveal rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-ink">
+            <img src="assets/img/project-05/app-settlement-report-screen.jpg" alt="Aydi app settlement report screen" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">The beta settlement report screen</figcaption>
+          </figure>
+          <figure class="reveal reveal-delay-1 rounded-2xl border border-charcoal/10 dark:border-cream/10 overflow-hidden bg-ink">
+            <img src="assets/img/project-05/app-payment-report-screen.jpg" alt="Aydi app payment report screen" class="w-full object-contain">
+            <figcaption class="px-4 py-3 font-mono text-[10px] uppercase tracking-widest text-charcoal/50 dark:text-cream/50">The beta payment report screen</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-paper dark:bg-charcoal/20 py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Recommendations</h2>
+          <ol class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">01</span>Add a Plot Number and a formal serial-numbered, stamped bill for compliance and audit</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">02</span>Let clients choose their own settlement week start and end day</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">03</span>Rebuild report terminology to match clients&rsquo; existing accounting language</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">04</span>Split settlement data into per-time and per-level report types instead of one flat export</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">05</span>Add supplier-commission logic and multiple daily-wage rates by time or instance</li>
+            <li class="flex gap-3"><span class="font-mono text-xs text-stone">06</span>Add validation that flags productivity entries exceeding a plot&rsquo;s real capacity</li>
+          </ol>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Impact</h2>
+          <p class="mt-6 rounded-2xl bg-moss/10 dark:bg-beige/10 p-6 text-lg text-charcoal dark:text-cream">Directly shaped the settlement-report rebuild roadmap — requirements, layout, and calculation-logic fixes were each prioritized by the percentage of interviewees who raised them, and the research flagged monitoring-cost, plan-vs-real, and tax reports as the next research scope beyond settlements alone.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14 grid gap-12 md:grid-cols-2 md:gap-20">
+        <div class="reveal">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Reflection</h2>
+          <p class="mt-6 max-w-md text-charcoal/75 dark:text-cream/75">Physically visiting three working farms and collecting their handwritten settlement sheets did more to explain the accuracy gap than any interview question could — seeing a company&rsquo;s own hand-drawn table next to the app&rsquo;s export made the mismatch immediate and concrete for stakeholders.</p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h2 class="font-display text-2xl text-charcoal dark:text-cream">Lessons Learned</h2>
+          <ul class="mt-6 space-y-3 text-charcoal/75 dark:text-cream/75">
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>When a research target isn&rsquo;t met (25 planned, 7 completed), reporting the shortfall transparently protects the credibility of the findings.</li>
+            <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-moss dark:bg-beige"></span>Comparing the product&rsquo;s output against users&rsquo; own artifacts surfaced concrete, buildable requirements that usability questions alone would have missed.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-paper dark:bg-charcoal/20 py-20 md:py-28">
+      <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+        <div class="reveal">
+          <p class="font-mono text-xs uppercase tracking-widest text-stone">Next project</p>
+          <a href="work-project-01.html" class="group mt-4 flex items-center justify-between gap-6 border-b border-charcoal/10 dark:border-cream/10 pb-8">
+            <h2 class="font-display text-4xl md:text-6xl text-charcoal dark:text-cream group-hover:text-moss dark:group-hover:text-beige">Khazna &mdash; App Revamp</h2>
+            <span class="font-mono text-xs uppercase tracking-widest text-charcoal/50 dark:text-cream/50">Research Case Study — FinTech</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer class="border-t border-charcoal/10 dark:border-cream/10 bg-cream dark:bg-ink py-14">
+  <div class="mx-auto w-full max-w-content px-6 md:px-10 lg:px-14">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-10">
+      <div>
+        <p class="font-display text-3xl text-charcoal dark:text-cream">Let&rsquo;s make sense of it together.</p>
+        <a href="contact.html" class="mt-3 inline-block font-mono text-xs uppercase tracking-widest text-rust dark:text-beige underline-grow">Get in touch</a>
+      </div>
+      <div class="flex flex-wrap gap-x-10 gap-y-4">
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-stone">Site</span>
+          <a href="about.html" class="text-sm text-charcoal/80 dark:text-cream/80">About</a>
+          <a href="work.html" class="text-sm text-charcoal/80 dark:text-cream/80">Work</a>
+          <a href="learning.html" class="text-sm text-charcoal/80 dark:text-cream/80">Learning</a>
+          <a href="resume.html" class="text-sm text-charcoal/80 dark:text-cream/80">Resume</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-stone">Elsewhere</span>
+          <a href="mailto:aalaa.sultan@gmail.com" class="text-sm text-charcoal/80 dark:text-cream/80">Email</a>
+          <a href="https://www.linkedin.com/in/alaa-soltan-bab301168/" target="_blank" rel="noreferrer" class="text-sm text-charcoal/80 dark:text-cream/80">LinkedIn</a>
+          <a href="https://www.behance.net/aalaasultan11d2" target="_blank" rel="noreferrer" class="text-sm text-charcoal/80 dark:text-cream/80">Behance</a>
+          <a href="resume.html" class="text-sm text-charcoal/80 dark:text-cream/80">Resume (PDF)</a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-14 border-t border-charcoal/10 dark:border-cream/10 pt-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-xs text-charcoal/50 dark:text-cream/50">
+      <p>© 2026 Alaa Soltan. Senior UX Researcher.</p>
+      <p>Designed &amp; built with care.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

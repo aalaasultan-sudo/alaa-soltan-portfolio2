@@ -1,0 +1,38 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A8613F" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#E7E2D8"/>
+      <stop offset="100%" stop-color="#F7F3EC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)"/>
+
+  <!-- ranking cards fanned out, numbered 1-6 -->
+  <g>
+    <rect x="150" y="220" width="120" height="150" rx="10" fill="#FBFAF7" stroke="#221F1C" stroke-opacity="0.12" stroke-width="2" transform="rotate(-8 210 295)"/>
+    <rect x="230" y="200" width="120" height="150" rx="10" fill="#FBFAF7" stroke="#221F1C" stroke-opacity="0.12" stroke-width="2" transform="rotate(-2 290 275)"/>
+    <rect x="310" y="190" width="120" height="150" rx="10" fill="#FBFAF7" stroke="#A8613F" stroke-opacity="0.5" stroke-width="2.5" transform="rotate(4 370 265)"/>
+    <g transform="rotate(4 370 265)">
+      <rect x="322" y="202" width="24" height="24" rx="6" fill="#A8613F"/>
+      <text x="329" y="219" font-family="Space Grotesk, monospace" font-size="14" fill="#F7F3EC">1</text>
+      <text x="322" y="252" font-family="Inter, sans-serif" font-size="11" fill="#221F1C" fill-opacity="0.6">Working</text>
+      <text x="322" y="266" font-family="Inter, sans-serif" font-size="11" fill="#221F1C" fill-opacity="0.6">opportunities</text>
+    </g>
+    <rect x="390" y="205" width="120" height="150" rx="10" fill="#FBFAF7" stroke="#221F1C" stroke-opacity="0.12" stroke-width="2" transform="rotate(10 450 280)"/>
+  </g>
+
+  <!-- two persona chips -->
+  <g>
+    <circle cx="600" cy="150" r="30" fill="#5B6E5B" fill-opacity="0.7"/>
+    <text x="640" y="146" font-family="Space Grotesk, monospace" font-size="10" fill="#221F1C" fill-opacity="0.5">RADY SHEHATA</text>
+    <text x="640" y="160" font-family="Inter, sans-serif" font-size="9" fill="#221F1C" fill-opacity="0.4">60+, independence</text>
+  </g>
+  <g>
+    <circle cx="600" cy="210" r="30" fill="#A8613F" fill-opacity="0.7"/>
+    <text x="640" y="206" font-family="Space Grotesk, monospace" font-size="10" fill="#221F1C" fill-opacity="0.5">AMAL ALMOTAWAKEL</text>
+    <text x="640" y="220" font-family="Inter, sans-serif" font-size="9" fill="#221F1C" fill-opacity="0.4">Under 60, household</text>
+  </g>
+
+  <text x="100" y="440" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#221F1C" fill-opacity="0.4">919 surveyed. Two focus groups. One meaningful gap.</text>
+</svg>

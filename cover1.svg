@@ -1,0 +1,53 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D8CBB4"/>
+      <stop offset="55%" stop-color="#E7E2D8"/>
+      <stop offset="100%" stop-color="#F7F3EC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+
+  <!-- phone frame -->
+  <rect x="320" y="70" width="220" height="400" rx="28" fill="#FBFAF7" stroke="#221F1C" stroke-opacity="0.15" stroke-width="2"/>
+  <rect x="336" y="98" width="188" height="46" rx="10" fill="#221F1C" fill-opacity="0.06"/>
+  <text x="350" y="116" font-family="Space Grotesk, monospace" font-size="9" letter-spacing="1.5" fill="#221F1C" fill-opacity="0.45">SALARY ADVANCE</text>
+  <text x="350" y="132" font-family="Georgia, serif" font-size="17" fill="#221F1C">EGP 4,250.00</text>
+
+  <!-- feature grid: some highlighted (revamp focus), some dim (underused) -->
+  <g>
+    <rect x="336" y="156" width="86" height="66" rx="12" fill="#5B6E5B" fill-opacity="0.85"/>
+    <circle cx="360" cy="180" r="9" fill="#F7F3EC"/>
+    <text x="346" y="210" font-family="Inter, sans-serif" font-size="9" fill="#F7F3EC">Advance</text>
+
+    <rect x="438" y="156" width="86" height="66" rx="12" fill="#221F1C" fill-opacity="0.08"/>
+    <circle cx="462" cy="180" r="9" fill="#221F1C" fill-opacity="0.25"/>
+    <text x="446" y="210" font-family="Inter, sans-serif" font-size="9" fill="#221F1C" fill-opacity="0.4">BNPL</text>
+
+    <rect x="336" y="232" width="86" height="66" rx="12" fill="#221F1C" fill-opacity="0.08"/>
+    <circle cx="360" cy="256" r="9" fill="#221F1C" fill-opacity="0.25"/>
+    <text x="346" y="286" font-family="Inter, sans-serif" font-size="9" fill="#221F1C" fill-opacity="0.4">Bills</text>
+
+    <rect x="438" y="232" width="86" height="66" rx="12" fill="#A8613F" fill-opacity="0.75"/>
+    <circle cx="462" cy="256" r="9" fill="#F7F3EC"/>
+    <text x="446" y="286" font-family="Inter, sans-serif" font-size="9" fill="#F7F3EC">Card</text>
+  </g>
+
+  <!-- annotation lines suggesting research callouts -->
+  <line x1="524" y1="189" x2="600" y2="189" stroke="#221F1C" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="600" cy="189" r="4" fill="#A8613F"/>
+  <text x="612" y="193" font-family="Space Grotesk, monospace" font-size="10" fill="#221F1C" fill-opacity="0.55">Low discoverability</text>
+
+  <line x1="524" y1="265" x2="600" y2="330" stroke="#221F1C" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="600" cy="330" r="4" fill="#5B6E5B"/>
+  <text x="612" y="334" font-family="Space Grotesk, monospace" font-size="10" fill="#221F1C" fill-opacity="0.55">Trusted &amp; used</text>
+
+  <rect x="336" y="322" width="188" height="120" rx="10" fill="#221F1C" fill-opacity="0.04" stroke="#221F1C" stroke-opacity="0.1" stroke-dasharray="4 4"/>
+  <text x="352" y="350" font-family="Space Grotesk, monospace" font-size="9" letter-spacing="1" fill="#221F1C" fill-opacity="0.4">DBR</text>
+  <text x="352" y="368" font-family="Inter, sans-serif" font-size="9" fill="#221F1C" fill-opacity="0.35">Debt-burden ratio</text>
+  <text x="352" y="382" font-family="Inter, sans-serif" font-size="9" fill="#221F1C" fill-opacity="0.35">— unclear to 11/16</text>
+  <text x="352" y="396" font-family="Inter, sans-serif" font-size="9" fill="#221F1C" fill-opacity="0.35">regular users</text>
+
+  <text x="110" y="250" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#221F1C" fill-opacity="0.4">Trusted,</text>
+  <text x="90" y="278" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#221F1C" fill-opacity="0.4">but unexplored.</text>
+</svg>

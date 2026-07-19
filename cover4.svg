@@ -1,0 +1,41 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B9B2A3" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#E7E2D8"/>
+      <stop offset="100%" stop-color="#F7F3EC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg4)"/>
+
+  <!-- map card with route -->
+  <g>
+    <rect x="290" y="80" width="220" height="340" rx="26" fill="#FBFAF7" stroke="#221F1C" stroke-opacity="0.15" stroke-width="2"/>
+    <rect x="306" y="104" width="188" height="140" rx="10" fill="#221F1C" fill-opacity="0.05"/>
+    <path d="M320 220 L360 170 L410 200 L470 130" fill="none" stroke="#45AC4B" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="320" cy="220" r="6" fill="#221F1C" fill-opacity="0.5"/>
+    <circle cx="470" cy="130" r="6" fill="#45AC4B"/>
+
+    <text x="306" y="266" font-family="Space Grotesk, monospace" font-size="9" letter-spacing="1" fill="#221F1C" fill-opacity="0.4">OFFER 1 OF 5</text>
+    <rect x="306" y="278" width="188" height="52" rx="10" fill="#221F1C" fill-opacity="0.06"/>
+    <text x="318" y="300" font-family="Georgia, serif" font-size="15" fill="#221F1C">EGP 25</text>
+    <text x="318" y="316" font-family="Inter, sans-serif" font-size="9" fill="#221F1C" fill-opacity="0.45">18 min away</text>
+    <rect x="450" y="290" width="34" height="28" rx="6" fill="#45AC4B" fill-opacity="0.8"/>
+
+    <rect x="306" y="346" width="188" height="44" rx="22" fill="#45AC4B"/>
+    <text x="352" y="373" font-family="Inter, sans-serif" font-size="12" fill="#F7F3EC">Request a ride</text>
+  </g>
+
+  <!-- annotation -->
+  <line x1="290" y1="260" x2="220" y2="260" stroke="#221F1C" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="216" cy="260" r="4" fill="#A8613F"/>
+  <text x="90" y="255" font-family="Space Grotesk, monospace" font-size="9" fill="#221F1C" fill-opacity="0.5">Compare offers</text>
+  <text x="90" y="269" font-family="Space Grotesk, monospace" font-size="9" fill="#221F1C" fill-opacity="0.5">— 5/7 users struggled</text>
+
+  <line x1="510" y1="360" x2="590" y2="360" stroke="#221F1C" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="594" cy="360" r="4" fill="#5B6E5B"/>
+  <text x="606" y="356" font-family="Space Grotesk, monospace" font-size="9" fill="#221F1C" fill-opacity="0.5">Set your own</text>
+  <text x="606" y="370" font-family="Space Grotesk, monospace" font-size="9" fill="#221F1C" fill-opacity="0.5">fare — 5/5 approved</text>
+
+  <text x="100" y="450" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#221F1C" fill-opacity="0.4">Two rounds of testing. Validated fixes.</text>
+</svg>
